@@ -1,0 +1,549 @@
+
+:root {
+    --yellow: #ff69b4;
+    --gold: #ff1493;
+    --ink: #5a1038;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background: radial-gradient(
+        circle at 50% 15%,
+        #ffc1e0,
+        #ff91c8 58%,
+        #ff69b4
+    );
+
+    color: #5a1038;
+
+    font-family: Georgia, serif;
+
+    overflow-x: hidden;
+
+    text-align: center;
+}
+
+/* ALL SECTIONS */
+
+section {
+    min-height: 100vh;
+
+    padding: 70px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+/* HEADINGS */
+
+h1 {
+    font-size: clamp(2.4rem, 8vw, 5.4rem);
+
+    margin: 12px 0;
+
+    color: #a80059;
+
+    text-shadow: 0 0 24px #ffffff90;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+
+    color: #8b004b;
+
+    text-shadow: 0 0 15px #ffffff90;
+}
+
+/* PARAGRAPH */
+
+p {
+    font-family: Arial, sans-serif;
+
+    line-height: 1.8;
+
+    color: #5a1038;
+
+    max-width: 680px;
+}
+
+/* SMALL TEXT */
+
+.small {
+    font-size: 0.9rem;
+
+    color: #a80059;
+
+    letter-spacing: 2px;
+}
+
+/* BUTTON */
+
+button {
+    border: 1px solid #ffffff;
+
+    border-radius: 30px;
+
+    padding: 14px 25px;
+
+    background: linear-gradient(
+        90deg,
+        #ff1493,
+        #ff69b4
+    );
+
+    color: #ffffff;
+
+    font-weight: bold;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 25px #ff149380;
+
+    margin: 8px;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 30px #ff1493a0;
+}
+
+/* HIDE SECTIONS */
+
+.hidden {
+    display: none !important;
+}
+
+/* GIFT ANIMATION */
+
+.gift {
+    font-size: 100px;
+
+    animation: bob 1.6s infinite;
+
+    filter: drop-shadow(0 0 15px #ff1493);
+}
+
+/* CAKE ANIMATION */
+
+.cake {
+    font-size: 115px;
+
+    filter: drop-shadow(0 0 20px #ff1493);
+
+    animation: bob 2s infinite;
+}
+
+/* BOB ANIMATION */
+
+@keyframes bob {
+
+    50% {
+        transform: translateY(-14px) rotate(2deg);
+    }
+
+}
+
+/* FLOATING BALLOONS */
+
+.balloon {
+    position: fixed;
+
+    bottom: -130px;
+
+    font-size: 54px;
+
+    animation: rise 9s linear infinite;
+
+    pointer-events: none;
+
+    filter: drop-shadow(0 0 12px #ff1493);
+}
+
+@keyframes rise {
+
+    to {
+        transform: translateY(-120vh) rotate(15deg);
+    }
+
+}
+
+/* BALLOON PAGE */
+
+.balloon-row {
+    font-size: 70px;
+
+    margin: 20px;
+
+    filter: drop-shadow(0 0 15px #ff1493);
+}
+
+/* LOVE LETTER */
+
+.letter {
+    background: #ffe4f1;
+
+    color: #5a1038;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    max-width: 650px;
+
+    box-shadow: 0 15px 45px #ff149380;
+
+    line-height: 1.9;
+
+    transform: rotate(-1deg);
+
+    border: 1px solid #ff69b4;
+}
+
+.letter p {
+    color: #5a1038;
+}
+
+/* SUNFLOWER */
+
+.sunflowers {
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    font-size: clamp(3rem, 10vw, 6rem);
+
+    margin: 25px;
+}
+
+.flower {
+    display: inline-block;
+
+    animation: bloom 2.5s ease-in-out infinite alternate;
+
+    filter: drop-shadow(0 0 15px #ff1493);
+}
+
+.flower:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.flower:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+/* FLOWER BLOOM ANIMATION */
+
+@keyframes bloom {
+
+    from {
+        transform: scale(0.65) rotate(-12deg);
+    }
+
+    to {
+        transform: scale(1.08) rotate(12deg);
+    }
+
+}
+
+/* FINAL PAGE */
+
+.final-flowers {
+    font-size: 90px;
+
+    filter: drop-shadow(0 0 20px #ff1493);
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+
+    color: #8b004b;
+
+    font: 12px Arial;
+}
+
+/* MUSIC PLAYER */
+
+.musicbox {
+    position: fixed;
+
+    right: 12px;
+
+    bottom: 12px;
+
+    z-index: 10;
+
+    background: #ffe4f1ed;
+
+    padding: 12px;
+
+    border: 1px solid #ff69b4;
+
+    border-radius: 16px;
+
+    max-width: calc(100vw - 24px);
+
+    box-shadow: 0 5px 20px #ff149380;
+}
+
+.music-title {
+    font: 12px Arial;
+
+    color: #8b004b;
+
+    margin-bottom: 7px;
+}
+
+.music-button {
+    padding: 9px 16px;
+
+    font-size: 13px;
+}
+
+#musicStatus {
+    font: 11px Arial;
+
+    color: #8b004b;
+}
+
+/* CONFETTI */
+
+#confetti {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 55px 16px;
+    }
+
+    .musicbox {
+        right: 8px;
+
+        bottom: 8px;
+    }
+
+}
+
+.balloon-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.balloon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+}
+
+.love-balloon {
+    display: inline-block;
+    font-size: 65px;
+    cursor: pointer;
+    animation: balloonFloat 2s infinite ease-in-out;
+}
+
+@keyframes balloonFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.balloon-pop {
+    animation: balloonBurst 0.5s forwards;
+}
+
+@keyframes balloonBurst {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.5);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+.balloon-poem {
+    background: linear-gradient(135deg, #ff69b4, #ffc0cb);
+    color: #800040;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+    width: 180px;
+    box-shadow: 0 0 20px #ff69b480;
+    animation: poemShow 0.8s ease;
+}
+
+@keyframes poemShow {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .balloon-container {
+        width: 140px;
+    }
+
+    .love-balloon {
+        font-size: 50px;
+    }
+
+    .balloon-poem {
+        width: 140px;
+        font-size: 13px;
+    }
+}
+
+.next-btn {
+    display: block;
+    margin: 40px auto;
+    padding: 15px 35px;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #ff69b480;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px #ff149380;
+}
+
+
+.proposal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.accept-btn {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff69b480;
+}
+
+.reject-btn {
+    background: #333;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#proposalMessage {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ffc0cb, #fff0f5);
+    color: #800040;
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.8;
+    animation: poemShow 1s ease;
+}
+
+.privacy-note {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+
+/* WATCH AGAIN BUTTON */
+
+.watch-again-btn {
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(255, 20, 147, 0.4);
+    transition: 0.3s;
+}
+
+.watch-again-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(255, 20, 147, 0.6);
+}
+
+

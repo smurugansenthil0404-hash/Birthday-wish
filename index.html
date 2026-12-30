@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Wish ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="confetti"></canvas>
+
+    <!-- START PAGE -->
+
+    <section id="start">
+
+        <div class="small">
+            A LITTLE SURPRISE MADE WITH LOVE
+        </div>
+
+        <div class="gift">🎁</div>
+
+        <h1>Are you ready?</h1>
+
+        <p>
+            Something Special for Someone Special... 🌻
+        </p>
+
+        <button 
+
+        <button onclick="startMusic(); showSection('welcome'); burst()">
+        Open Your Surprise ✨
+        </button>
+
+
+    </section>
+
+
+    <!-- WELCOME PAGE -->
+
+    <section id="welcome" class="hidden">
+
+        <div class="small">
+            TODAY IS ALL ABOUT YOU
+        </div>
+
+        <h1>Happiest Birthday Madhujo</h1>
+
+        <h2>My Favorite Person ✨ 🌻</h2>
+
+        <p>
+            May every day bring you happiness. ❤️
+        </p>
+
+        <button onclick="showSection('cake')">
+            Next Surprise →
+        </button>
+
+    </section>
+
+
+    <!-- CAKE PAGE -->
+
+    <section id="cake" class="hidden">
+
+        <h2>Cake First... Obviously! 🎂</h2>
+
+        <div class="cake">🎂</div>
+
+        <p>
+            A little moment, a thousand beautiful wishes. ✨
+        </p>
+
+        <button onclick="showSection('balloons'); burst()">
+            Pop the Balloons 🎈
+        </button>
+
+    </section>
+
+
+    <!-- POP BALLOONS PAGE -->
+
+    <section id="balloons" class="hidden">
+
+        <div class="small">
+            A LITTLE SECRET INSIDE EVERY BALLOON 💗
+        </div>
+
+        <h1>Pop a Balloon 🎈</h1>
+
+        <p>
+            Touch a balloon and discover a little love message ❤️
+        </p>
+
+        <div class="balloon-row">
+
+            <div class="balloon-container">
+
+                <span class="love-balloon" onclick="popBalloon(this, 0)">🎈</span>
+
+                <div class="balloon-poem hidden"></div>
+
+            </div>
+
+
+            <div class="balloon-container">
+
+                <span class="love-balloon" onclick="popBalloon(this, 1)">🎈</span>
+
+                <div class="balloon-poem hidden"></div>
+
+            </div>
+
+
+            <div class="balloon-container">
+
+                <span class="love-balloon" onclick="popBalloon(this, 2)">🎈</span>
+
+                <div class="balloon-poem hidden"></div>
+
+            </div>
+
+
+            <div class="balloon-container">
+
+                <span class="love-balloon" onclick="popBalloon(this, 3)">🎈</span>
+
+                <div class="balloon-poem hidden"></div>
+
+            </div>
+
+
+            <div class="balloon-container">
+
+                <span class="love-balloon" onclick="popBalloon(this, 4)">🎈</span>
+
+                <div class="balloon-poem hidden"></div>
+
+            </div>
+
+        </div>
+
+        <button class="next-btn" onclick="showSection('sunflower')">
+            Next Surprise 🌻 →
+        </button>
+
+    </section>
+
+
+    <!-- SUNFLOWER PAGE -->
+
+    <section id="sunflower" class="hidden">
+
+        <div class="small">
+            My Heart Blooms for You 🌻
+        </div>
+
+        <h1>For Someone Special 💛</h1>
+
+        <div class="sunflowers">
+
+            <span class="flower">🌻</span>
+            <span class="flower">🌻</span>
+            <span class="flower">🌻</span>
+
+        </div>
+
+        <p>
+            My heart has a little secret, and it's all about you. 🌻
+        </p>
+
+        <button onclick="showSection('letter')">
+            One Little Note 💌
+        </button>
+
+    </section>
+
+
+    <!-- LOVE LETTER PAGE -->
+
+    <section id="letter" class="hidden">
+
+        <h2>From Murugan, With Love 💌</h2>
+
+        <div class="letter">
+
+            <strong>My Unspoken Feelings 💌</strong>
+
+            <p>
+                For three years, you have been a beautiful part of my thoughts and my heart. ❤️
+
+                Every time I see you, there is a happiness I can't explain.
+
+                Maybe my feelings have always been a secret, but your smile has always been something I wished to see.
+
+                On your birthday, I just want to wish you a life full of love, happiness, and beautiful dreams.
+
+                No matter what happens, I hope you always keep smiling and shining like my favorite sunflower.
+
+                I Love You  ❤️
+
+                Happy Birthday! 🌻💛
+            </p>
+
+            <strong>With Love,</strong>
+
+            <br>
+
+            Murugan ❤️
+
+        </div>
+
+        <button onclick="showSection('final'); burst()">
+            See Your Final Surprise ✨
+        </button>
+
+    </section>
+
+
+    <!-- FINAL PAGE -->
+
+    <section id="final" class="hidden">
+
+        <div class="small">
+            MADE WITH LOVE, JUST FOR YOU
+        </div>
+
+        <h1>Happiest BIRTHDAY Madhujo</h1>
+
+        <h2>My Unspoken Love ❤️</h2>
+
+        <div class="final-flowers">
+            ❤️🌻💛
+        </div>
+
+        <p>
+            May all your dreams come true. ✨
+
+            May your life be filled with happiness and love. ❤️
+        </p>
+        <p>
+            From Murugan, with love. ❤️
+        </p>
+
+        <div class="proposal-buttons">
+
+        <button class="accept-btn" onclick="proposalResponse('accept')">
+        ACCEPT ❤️
+        </button>
+
+        <button class="reject-btn" onclick="proposalResponse('reject')">
+        REJECT 💔
+        </button>
+
+        <button onclick="showSection('start'); burst()">
+         Watch Again 🔁
+        </button>
+
+        </div>
+
+        <div id="proposalMessage" class="hidden"></div>
+
+        <p class="privacy-note">
+          Your response will be shared privately with Murugan.
+        </p>
+
+
+    </section>
+
+
+    <!-- MUSIC PLAYER -->
+
+    <div class="musicbox">
+
+        <div class="music-title">
+            🎵 Ovvundraai Thirudugiraai - Karaoke
+        </div>
+
+        <audio id="music" loop autoplay>
+
+            <source
+                 src="Ovvundraai-Thirudugiraai-(Karaoke-Version)-MassTamilan.dev.mp3"
+                type="audio/mpeg">
+
+        </audio>
+
+        <button class="music-button" onclick="toggleMusic()">
+            Play / Pause 🎶
+        </button>
+
+        <div id="musicStatus">
+            Song Ready 🎶
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        Made with ❤️ by Murugan
+        <br>
+        A Sunflower Birthday Surprise 🌻
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
