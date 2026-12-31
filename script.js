@@ -251,16 +251,16 @@ function proposalResponse(answer) {
     if (answer === "accept") {
 
         message.innerText =
-            "You just made my heart the happiest! ❤️ " +
-            "I have liked you for so long, and today feels like a beautiful dream. " +
-            "Thank you for giving my love a chance. 💖";
-
+           "Thank you for understanding my feelings. ❤️ " +
+           "At least, I finally expressed what was in my heart. " +
+           "Now I feel so relaxed and happy because I don't have to hide my feelings anymore. 😊";
     } else {
 
         message.innerText =
-            "It's okay. I'm sorry if my feelings made you uncomfortable. ❤️ " +
-            "Please don't tell anyone about this. " +
-            "Let's keep this little secret between us. 🤍";
+        "That's okay. I understand your feelings. ❤️ " +
+         "I just wanted you to know how special you are to me. " +
+         "Okay, at least I expressed what was in my heart. " +
+         "Now I feel a little relaxed and peaceful because I finally shared my feelings with you. 😊";
 
     }
 
